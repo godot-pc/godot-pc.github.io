@@ -1,0 +1,900 @@
+# Scene Tree Notes: all guides
+
+# Godot Engine: what the free 2D and 3D game engine does and where to get it
+
+URL: https://godot-pc.github.io/index.html
+Updated: 2026-12-02
+
+Godot Engine is a free, open source editor for 2D and 3D games under the MIT licence. This guide explains what version 4.7.2 includes, what it needs to run, how it compares with Unity and GameMaker, and how to get the official build.
+
+## Key facts
+
+- Current stable: 4.7.2, 18 August 2026
+- Next release: 4.8 RC 1, 27 November 2026
+- Price: Free, MIT licence
+- Languages: GDScript, C#, C++ via GDExtension
+- Editor runs on: Windows, macOS, Linux, Android, Web
+- Checked: 2026-12-02
+
+Godot Engine is a free and open source editor for making 2D and 3D games, released under the MIT licence with no fees or royalties. The current stable version is 4.7.2 from 18 August 2026, and it runs on Windows, macOS and Linux without installation. Version 4.8 has been at release candidate stage since 27 November 2026.
+
+## What the engine is
+
+Godot Engine is a game engine and an editor in one program: you build scenes out of nodes, attach scripts to them, and export the result to desktop, mobile and the web. It is free under the MIT licence, which means no subscription, no seat fees and no royalty on what your game earns. The project is developed in the open by volunteers and a small paid team, funded by donations and sponsors through a nonprofit foundation.
+The latest stable release is 4.7.2, published on 18 August 2026. The 4.8 branch reached its first release candidate on 27 November 2026; the team says known critical regressions are fixed and features are locked, but it still asks testers to back up their projects first. For a new project, the documentation points to the newest stable 4.x branch and its latest patch release.
+This site is an independent guide, not the official one. It reads the vendor's download pages, release notes and documentation, puts the important numbers in one place, and adds the comparisons the official pages leave out. When you are ready, the [download page](download.html) explains which build to pick and sends you to the official file.
+
+## Pages in this guide
+
+- Review: What the editor does well, where it is weaker, and a score out of 10.
+- Download: Standard or .NET build, the architectures on offer, and the extract and run setup.
+- Is it free: The MIT licence, the one notice you must keep, and the costs that remain around a release.
+- System requirements: Minimum and recommended hardware for the editor, and how the renderer changes them.
+- Getting started: From the Project Manager to a running scene and an exported build.
+- Versus Unity: Licence, price above $200,000 in revenue, languages and consoles.
+- Versus GameMaker: Two 2D favourites compared on price, platforms and 3D.
+- Alternatives: Six other engines and frameworks, free and paid.
+- Fixes: Slow editor, long first start, crashes on open, and .NET problems.
+
+## Two builds: standard and .NET
+
+On every desktop system the download page offers two builds of the same release. The standard build supports GDScript, the engine's own Python inspired language, and C++ through GDExtension. The .NET build adds C# and needs the .NET SDK installed. Neither build costs anything, and you can keep both side by side because neither one installs into the system.
+| Build | Languages | Extra requirement | C# export to the web |
+|---|---|---|---|
+| Standard | GDScript, C++ via GDExtension | None | Not applicable |
+| .NET | C#, GDScript, C++ via GDExtension | .NET SDK | No, the vendor points to the 3.x branch |
+Copies sold or listed on itch.io, Steam and the Epic Games Store are the same engine, but the vendor notes they do not include .NET support, so C# users should take the zip from the official site.
+
+## Limits to know before you start
+
+The engine is capable, but a few limits come straight from its own pages:
+- Console export is not built in. Releases on Switch, PlayStation or Xbox go through third party porting companies or middleware vendors.
+- C# projects cannot be exported to the web in 4.x; the vendor points C# web projects to the 3.x branch.
+- The browser editor is meant for learning and experiments, not production work.
+- Only the latest patch release of a branch gets support on the official community platforms.
+If those limits suit your project, check your hardware against the [system requirements](system-requirements.html) and read the [full review](review.html) for a verdict. Wondering about money? The [licence and cost page](is-godot-free.html) covers what the MIT terms ask of you, and the [comparison with Unity](godot-vs-unity.html) puts the two engines side by side. Complete beginners can follow the [getting started guide](getting-started.html).
+
+> No fee, no royalty, no installer.
+Download a zip, extract it and start building.
+
+
+## FAQ
+
+**Is Godot Engine really free?**
+
+Yes. The engine is released under the MIT licence, so you can use it for personal, non profit or commercial games without paying fees or royalties. The only condition is keeping the copyright and licence notice when you redistribute the engine, which includes shipping it inside your game.
+
+**What is the latest version?**
+
+The latest stable release is 4.7.2, published on 18 August 2026. Version 4.8 reached Release Candidate 1 on 27 November 2026; it is a preview, so back up projects before you try it.
+
+**Which programming languages does it support?**
+
+GDScript is built in and is the language most tutorials use. C# works in the separate .NET build on desktop and mobile, C++ is supported through GDExtension, and community bindings exist for Rust, Nim, Python and JavaScript.
+
+**Can I publish games to consoles?**
+
+Not directly from the editor. It exports to Windows, macOS, Linux, Android, iOS and the web, while console releases go through third party porting companies or middleware vendors such as W4 Games. The documentation lists these providers but the project does not run console exports itself.
+
+**Does it need to be installed?**
+
+No. The program is self contained: you extract the zip and run the executable. Windows builds are code signed by Prehensile Tales B.V.
+
+## Sources
+
+- [Godot Engine home page: latest release and news](https://godotengine.org/)
+- [Godot features page: languages, 2D, 3D, XR, licence](https://godotengine.org/features/)
+- [Godot blog: Release candidate Godot 4.8 RC 1](https://godotengine.org/article/release-candidate-godot-4-8-rc-1/)
+- [Godot Docs: release policy and support timeline](https://docs.godotengine.org/en/stable/about/release_policy.html)
+
+
+---
+
+# Download Godot Engine 4.7.2: which build to pick and how to run it
+
+URL: https://godot-pc.github.io/download.html
+Updated: 2026-12-02
+
+The Godot download is a zip from the official site: no installer, no account, no licence key. This page explains the standard and .NET builds, the architectures on offer and the steps to a running editor.
+
+## Key facts
+
+- Version: 4.7.2 stable
+- Released: 18 August 2026
+- Price: Free, MIT licence
+- Setup: Extract and run, no installer
+- Windows builds: x86_64, x86_32, arm64
+- File size: Not stated on the download page
+- Checked: 2026-12-02
+
+Download Godot Engine 4.7.2 from the official site as a zip, extract it and run the executable; nothing is installed and no account is needed. Pick the standard build for GDScript, or the .NET build if you write C#, which also needs the .NET SDK.
+
+## What you get
+
+The Godot download is the full editor in one archive. It includes the scene editor, the script editor, the 2D and 3D workspaces, the animation tools and the Project Manager that opens on first launch. Export templates, the files that turn a project into a game for each platform, are a separate download that you can add later from inside the editor.
+Two builds are offered for every desktop system. The standard build covers GDScript and GDExtension. The .NET build, labelled with C# support, adds C# and needs the .NET SDK on your machine. For the 4.8 release candidate the team raised the minimum to .NET 10, so check the requirement again when you move to 4.8.
+| Platform | Builds offered | Notes |
+|---|---|---|
+| Windows | x86_64, x86_32, arm64, each standard and .NET | Code signed by Prehensile Tales B.V. |
+| macOS | Standard and .NET | Apple Silicon and x86_64 |
+| Linux | Standard and .NET | *BSD also supported per the docs |
+| Android | Editor app | Experimental per the docs |
+| Web | Browser editor | For learning, not production |
+
+## Install in five steps
+
+1. Choose the build: Open the download page for your system and pick the standard build for GDScript, or the .NET build for C#. If you are unsure, take the standard one; you can add the .NET build later.
+2. Download the zip: Save the archive for your architecture. Most Windows PCs need x86_64; take arm64 only on ARM laptops. The .NET builds must match the real architecture, because running them under emulation is not supported.
+3. Extract and run: Unpack the zip to any folder and start the executable. The program is self contained, so there is no installer to run and nothing else to set up.
+4. Create or import a project: The Project Manager opens first. Create a project, import an existing one or download a demo. The [getting started guide](getting-started.html) walks through the first scene.
+5. Add export templates: When you want to build a game, open Editor > Manage Export Templates and install the templates that match your editor version.
+
+## Licence, trial and cost
+
+There is no trial and no paid tier. The MIT licence lets you use the editor for any purpose, including commercial games, and you keep all rights to your projects. The [licence and cost page](is-godot-free.html) explains the one condition: keep the copyright notice when you ship the engine inside your game.
+Copies on itch.io, Steam and the Epic Games Store are the same engine, but the vendor notes that they lack .NET and C# support. If you need C#, use the zip from the official site.
+
+## Check before you download
+
+The download page recommends Vulkan 1.0 compatible graphics and lists OpenGL 3.3 or OpenGL ES 3.0 as the minimum. Older or integrated GPUs can still run projects through the Compatibility renderer. Full CPU, memory and storage figures are on the [system requirements page](system-requirements.html).
+If the editor starts slowly or crashes after the download, the [troubleshooting page](troubleshooting.html) collects the fixes from the official docs.
+
+## Preview builds and older versions
+
+The release archive keeps every official version back to 1.0. Version 4.8 RC 1 has been available as a preview since 27 November 2026; the team says it is ready for testing in existing projects but asks you to make a backup first, ideally with version control. The 3.x branch, now at 3.6.3 from 22 August 2026, is still published for projects that need C# on the web.
+
+
+## FAQ
+
+**Is the Godot download safe?**
+
+Take it from godotengine.org or the stores the vendor lists. Windows executables are code signed by Prehensile Tales B.V., so Windows can show a verified publisher. Avoid repackaged installers from other sites.
+
+**How big is the download?**
+
+The official download page does not state a file size. The documentation says the editor needs about 200 MB of storage for the executable, project files and cache, while export templates are a separate download of up to 1.5 GB.
+
+**Standard or .NET: which should I choose?**
+
+Choose standard if you plan to use GDScript, which most tutorials use. Choose .NET only if you want C#; it needs the .NET SDK and cannot export C# projects to the web in 4.x.
+
+**Do I need an account or licence key?**
+
+No. The editor runs straight from the extracted folder with no sign in, activation or key. There is no trial period because the full program is free.
+
+**Can I use the Steam version instead?**
+
+Yes, for GDScript work. The vendor notes that store versions do not include .NET or C# support, so C# users need the zip from the official site.
+
+## Sources
+
+- [Godot blog: Release candidate Godot 4.8 RC 1, .NET 10 requirement](https://godotengine.org/article/release-candidate-godot-4-8-rc-1/)
+- [Godot Docs: system requirements, storage and export templates](https://docs.godotengine.org/en/stable/about/system_requirements.html)
+
+
+---
+
+# Godot Engine review: a free editor for 2D, 3D and XR, with clear limits
+
+URL: https://godot-pc.github.io/review.html
+Updated: 2026-12-02
+
+This Godot Engine review covers version 4.7.2, a complete game editor that costs nothing and asks for no royalty. It is strongest in 2D, capable in 3D and XR, and weakest where platform holders are involved: consoles and C# on the web.
+
+## Key facts
+
+- Score: 8.5 / 10
+- Version: 4.7.2 stable
+- Price: Free, MIT licence
+- Best at: 2D, small and mid sized 3D, XR
+- Languages: GDScript, C#, C++
+- Missing: Built in console export
+- Checked: 2026-12-02
+
+Godot Engine 4.7.2 earns 8.5 out of 10 in this review. It gives you a full 2D and 3D editor, its own easy scripting language, C# and C++ options, and exports to desktop, mobile and the web for free under the MIT licence. The main drawbacks are console releases that need a third party and no C# export to the web.
+
+## Verdict (8.5/10)
+
+For solo developers, students and small studios the engine is the easiest recommendation in this category: nothing to pay, nothing to report, and a small download that runs without installation. Look elsewhere if your plan depends on console releases without a porting partner, or if your team ships C# games to the browser.
+
+## Scenes and nodes
+
+In this Godot Engine review the first thing to understand is the building block: everything is a node. A sprite, a camera, a collision shape and a sound player are all nodes. You group nodes into scenes, save them, and reuse scenes inside other scenes, so a player character, an enemy and a whole level follow the same pattern. Custom resources let you describe data such as items or character stats and assign them in the inspector.
+The approach favours composition over deep inheritance, and the vendor points out that its editor is itself built with the engine's GUI system. In practice that means one mental model for 2D, 3D and interface work, which shortens the learning curve once the idea clicks.
+
+## Scripting: GDScript, C# and C++
+
+GDScript is the built in language. It borrows from Python, supports optional static typing and is tightly integrated with the editor, which is why most tutorials use it. C# runs in a separate .NET build with first class support on desktop and mobile; since 4.2, C# projects cannot export to the web, and the vendor sends those users to the 3.x branch.
+For speed critical code, C++ is supported officially through the GDExtension API, which works without recompiling the engine. Community bindings cover Rust, Nim, Python and JavaScript. Because the source is open, you can also write your own engine modules in C++ when a plugin is not enough.
+
+## 2D, 3D and XR
+
+Graphics are where the program has grown most during the 4.x series. The main pieces:
+- Dedicated 2D: A real 2D pipeline in pixel coordinates, a tile map editor with terrains and patterns, plus 2D lights, particles and skeletons.
+- 3D renderers: Vulkan, Direct3D 12 and Metal for modern GPUs, and an OpenGL based Compatibility renderer for older and integrated graphics.
+- Import: Blender files directly, plus glTF and FBX, with changes picked up in the editor when you save the source file.
+- XR: OpenXR and WebXR built in, the first party XR Tools addon, and an editor that runs on supported headsets. Version 4.8 adds Apple Vision Pro export.
+- Movie Maker: Records gameplay or scripted scenes at a stable frame rate for trailers and prerendered cutscenes.
+
+## Export targets and consoles
+
+Projects export to Windows, macOS, Linux and *BSD, Android, iOS and the web, and you can deploy to a test device over SSH with the debugger attached. Export templates are installed per version from inside the editor.
+Consoles are the gap. The documentation explains that official console export is not offered for legal and licensing reasons, so studios hire a porting company or use middleware such as W4 Games, which lists ports for Nintendo Switch, Xbox Series X|S and PlayStation 5. Steam Deck runs the regular Linux export.
+
+## Cost and project health
+
+The engine is free under the MIT licence; the [licence and cost page](is-godot-free.html) covers the details. Development is paid for by donations and corporate sponsors, and JetBrains renewed its Platinum sponsorship in November 2026. Releases come several times a year: 4.7 in June 2026, patch releases in July and August, and 4.8 at release candidate in late November.
+Shipped titles listed on the features page include Slay the Spire 2, Buckshot Roulette, Cassette Beasts and Halls of Torment, which shows the editor is used for commercial games, not only hobby projects.
+
+## Pros and cons
+
+Pros:
+- No fees, seats or royalties under MIT
+- Small download that runs without installation
+- GDScript is easy to learn and has optional static typing
+- Strong dedicated 2D tools
+- OpenXR and WebXR built in
+- Source code open to read and change
+Cons:
+- No built in console export
+- C# projects cannot export to the web in 4.x
+- Web editor is not meant for production
+- Forward+ and Mobile compile shaders on first start, so the first launch can be slow
+
+## Is Godot Engine right for you?
+
+Choose it for 2D games, small to mid sized 3D projects, XR prototypes and teaching. If you are weighing it against the biggest commercial option, the [Unity comparison](godot-vs-unity.html) sets prices and platforms side by side, and the [list of alternatives](alternatives.html) covers other engines worth a look. Check the [hardware requirements](system-requirements.html), then get the official build from the [download page](download.html).
+
+
+## FAQ
+
+**Is Godot Engine good for beginners?**
+
+Yes. GDScript is easy to read, the official docs include step by step 2D and 3D tutorials, and the editor is free, so trying it costs nothing. The docs also link a browser app for practising GDScript.
+
+**Is it good for 3D?**
+
+It handles 3D with Vulkan, Direct3D 12 and Metal renderers, several global illumination options, volumetric fog and direct Blender import. The 2D tools are more specialised, but the 3D side covers the needs of most small and mid sized projects.
+
+**Can I sell games made with it?**
+
+Yes. The MIT licence allows commercial use with no revenue share, and your game can use any licence you like. Keep the engine's copyright notice in your credits or licence screen.
+
+**Does it support C#?**
+
+Yes, through the separate .NET build on desktop and mobile platforms. Web export of C# projects is not available in 4.x.
+
+**Which known games were made with it?**
+
+The vendor's features page lists Slay the Spire 2 by Mega Crit, Buckshot Roulette by Mike Klubnika, Cassette Beasts by Bytten Studio and DOGWALK by Blender Studio, among others.
+
+## Sources
+
+- [Godot features page: nodes, languages, 2D, 3D, XR, platforms](https://godotengine.org/features/)
+- [Godot Engine home page: releases, news and sponsors](https://godotengine.org/)
+- [Godot Docs: console support and porting providers](https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html)
+- [Godot Docs: frequently asked questions](https://docs.godotengine.org/en/stable/about/faq.html)
+
+
+---
+
+# Is Godot free? Price, MIT licence and what you owe
+
+URL: https://godot-pc.github.io/is-godot-free.html
+Updated: 2026-12-02
+
+Is Godot free? Yes: the engine costs nothing to download or use, for hobby or commercial work, and it takes no royalty. This page explains the MIT licence, the one notice you must keep, and the costs that can still appear around a release.
+
+## Key facts
+
+- Price: $0
+- Licence: MIT
+- Royalties: None
+- Seats or accounts: None
+- Paid plans: None published
+- Refund policy: Not applicable, nothing is sold
+- Checked: 2026-12-02
+
+Yes, Godot is free. It is released under the MIT licence, so you can make and sell games without paying a fee, buying seats or sharing revenue. The only obligation is to include the engine's copyright and licence notice when your game ships with the engine inside it.
+
+## What it costs
+
+Is Godot free for every use? The engine has no price list because there is nothing to buy. The official site offers the full editor, both the standard and .NET builds, the export templates and the source code at no charge, and there is no premium edition with extra features. Money flows the other way: development is funded by voluntary donations and corporate sponsors.
+| Item | Cost | Notes |
+|---|---|---|
+| Editor, standard build | Free | GDScript and GDExtension |
+| Editor, .NET build | Free | C# support, needs the .NET SDK |
+| Export templates | Free | Separate download per version |
+| Commercial release | Free | No royalty or revenue share |
+| Source code | Free | MIT licence, may be modified |
+| Console ports | Set by third parties | Porting companies or middleware vendors |
+
+## What the MIT licence lets you do
+
+The MIT licence is one of the shortest permissive licences in use. Under it you may use the engine for personal, non profit or commercial projects, change its source, and even build your own engine on top of it. Your game and its assets stay yours and can be released under any licence you choose, open or closed.
+Because nothing is metered, there is no revenue threshold to watch and no sales report to file. That is the main financial difference from commercial engines, covered in the [Unity comparison](godot-vs-unity.html) and the [GameMaker comparison](godot-vs-gamemaker.html).
+
+## The one thing you owe
+
+When you distribute a game, you distribute the engine with it, so the licence text and copyright notice must travel along. The documentation on complying with licences lists several acceptable ways to include it:
+- A credits screen that contains the notice
+- A licences screen reachable from the game's menu
+- Printing the notice to the output log
+- A text file shipped next to the game
+- A printed manual, for physical releases
+- A link to the licence where the other options are impractical
+Some components bundled with the engine carry their own third party licences, and the same page explains how to include those notices too.
+
+## Costs that can still appear
+
+Free does not mean every part of a release is free. Store fees, signing certificates and console development kits are charged by those platforms, not by the engine. Distributing a signed and notarized macOS app needs an Apple Developer ID certificate, and console releases need a porting partner or middleware vendor whose prices are not published on the vendor's site.
+Donations are optional. The site asks individuals to support the project, but using the editor never depends on it, and there is no feature reserved for donors.
+
+## Refunds, cancellations and coupons
+
+Since nothing is sold, there is no refund policy, no subscription to cancel and no coupon to look for. Any site offering a discount code or a paid licence key for this engine is not selling the official product. Get the editor through the [download page](download.html), which points to the official build.
+
+## How the price compares
+
+| Engine | Entry price | Paid tier | Royalty |
+|---|---|---|---|
+| Godot | Free | None | None |
+| Unity | Personal free under $200,000 revenue and funding | Pro $2,310 a year per seat | None, runtime fee cancelled |
+| Unreal Engine | Free for games | Seat licence for some non game use | 5% of revenue above $1 million per product |
+| GameMaker | Free for non commercial use | Professional $99.99 once | None stated |
+Competitor prices were read on their official pages on 2 December 2026 and can change. For a verdict on the engine itself rather than its price, read the [review](review.html).
+
+## FAQ
+
+**Do I have to pay royalties on a Godot game?**
+
+No. The MIT licence has no royalty, revenue share or reporting duty, no matter how much the game earns.
+
+**Is there a paid or pro version?**
+
+No. Every feature is in the free build, and the .NET build with C# is free too. The official site sells no licences or subscriptions.
+
+**Do I have to show a logo or splash screen?**
+
+No logo or splash screen is required. You must include the copyright and licence notice somewhere a player can find it, such as the credits, a licences screen or a text file.
+
+**Can I sell a game made with the engine on Steam?**
+
+Yes. Commercial use is allowed and the game itself can be under any licence. Store fees are charged by the store, not by the engine.
+
+**Is there a refund or cancellation policy?**
+
+No, because nothing is sold and there is no subscription. Donations to the development fund are voluntary.
+
+## Sources
+
+- [Godot licence page: MIT licence summary](https://godotengine.org/license/)
+- [Godot Docs: complying with licences](https://docs.godotengine.org/en/stable/about/complying_with_licenses.html)
+- [Godot features page: completely open and free](https://godotengine.org/features/)
+- [Unity Personal: eligibility under $200K revenue and funding](https://unity.com/products/unity-personal)
+- [Unity pricing changes: Pro price per seat](https://unity.com/products/pricing-updates)
+
+
+---
+
+# Godot system requirements: what the editor needs to run
+
+URL: https://godot-pc.github.io/system-requirements.html
+Updated: 2026-12-02
+
+The Godot system requirements are modest: 4 GB of RAM and a GPU with OpenGL 3.3 are enough for the editor and a simple project. Here are the minimum and recommended figures from the official docs, and how the renderer choice changes them.
+
+## Key facts
+
+- Minimum RAM: 4 GB, 8 GB for the web editor
+- Recommended RAM: 8 GB, 12 GB for the web editor
+- Minimum GPU: Vulkan 1.0, or OpenGL 3.3
+- Recommended GPU: Dedicated, Vulkan 1.2 or OpenGL 4.6
+- Storage: 200 MB minimum, 2 GB recommended
+- Recommended OS: Windows 11, macOS 13, Linux after 2020
+- Checked: 2026-12-02
+
+The Godot system requirements for the 4.7 editor start at 4 GB of RAM, 200 MB of storage and a GPU with Vulkan 1.0 support, or OpenGL 3.3 with the Compatibility renderer. For smooth work the docs recommend a four core x86_64 CPU with SSE4.2, 8 GB of RAM, a dedicated GPU with Vulkan 1.2 and 2 GB of storage.
+
+## Minimum for the editor
+
+The minimum Godot system requirements describe a machine that can open the editor and work on a simple 2D or 3D project. They come from the system requirements page of the 4.7 documentation and are meant as guidance, not a guarantee.
+| Component | Minimum |
+|---|---|
+| Graphics, Forward+ and Mobile | Integrated GPU with full Vulkan 1.0 support |
+| Graphics, Compatibility | OpenGL 3.3 support |
+| RAM, native editor | 4 GB |
+| RAM, web editor | 8 GB |
+| Storage | 200 MB for the executable, project files and cache |
+| Export templates | Separate download, up to 1.5 GB |
+The download page sums up the graphics side the same way: Vulkan 1.0 hardware is recommended, and OpenGL 3.3 or OpenGL ES 3.0 is the floor.
+
+## Recommended for a smooth experience
+
+These are the figures to aim for on a machine you will use every day, especially for 3D work with the Forward+ renderer.
+| Component | Recommended |
+|---|---|
+| CPU | x86_64 with four or more cores and SSE4.2 |
+| Graphics | Dedicated GPU with Vulkan 1.2 or OpenGL 4.6 |
+| RAM, native editor | 8 GB |
+| RAM, web editor | 12 GB |
+| Storage | 2 GB |
+| Operating system | Windows 11, macOS 13, or Linux released after 2020 |
+
+## How the renderer changes the hardware you need
+
+When you create a project you choose one of three renderers, and that choice decides which GPU features are used. Forward+ targets desktop GPUs and runs on Vulkan, Direct3D 12 or Metal. Mobile uses the same modern APIs with a lighter feature set. Compatibility runs on OpenGL and reaches the widest range of hardware, including older integrated graphics and the web.
+If your GPU only supports OpenGL 3.3, pick Compatibility. The renderer can be changed later from the project settings, so starting with the light option and moving up is possible. On older Windows versions the docs have noted Vulkan driver memory leaks and suggest Compatibility there as well.
+
+## Operating systems and builds
+
+The editor runs on Windows, macOS, Linux and *BSD, with experimental editors for Android and the web. Windows builds exist for x86_64, x86_32 and arm64, and macOS builds run natively on Apple Silicon as well as on x86_64. The .NET build also needs the .NET SDK, and its Windows binaries must match the real processor architecture, since running them under emulation is not supported.
+Your players' hardware is a separate question. The docs give their own minimum and recommended figures for exported projects and stress that the real needs depend on the scope and graphics settings of each game, so test on low end hardware yourself before you publish.
+
+## Checklist before you download
+
+- Update your GPU driver; Vulkan support often depends on it.
+- Expect a slow first start with Forward+ or Mobile while shaders compile and cache.
+- Plan disk space for export templates if you will build games for several platforms.
+- Use the native editor rather than the browser editor for real projects.
+Ready? The [download page](download.html) explains which build to take. If the first start is slow or the editor stutters, the [troubleshooting page](troubleshooting.html) lists the fixes from the docs, and the [first project guide](getting-started.html) shows what to do once the editor runs.
+
+
+## FAQ
+
+**Can Godot run on a laptop with integrated graphics?**
+
+Yes. The minimum is an integrated GPU with Vulkan 1.0, and the Compatibility renderer needs only OpenGL 3.3. Complex 3D scenes will be slower, so start with Compatibility or Mobile.
+
+**How much RAM does the editor need?**
+
+At least 4 GB for the native editor and 8 GB for the web editor. The recommended amounts are 8 GB native and 12 GB in the browser.
+
+**Does it run on Apple Silicon Macs?**
+
+Yes. The official macOS builds run natively on Apple Silicon as well as on Intel x86_64 Macs.
+
+**How much disk space do I need?**
+
+About 200 MB covers the editor, project files and cache at minimum, and the docs recommend 2 GB. Export templates are extra, up to 1.5 GB for all platforms.
+
+**Does it run on Linux?**
+
+Yes. Linux and *BSD are supported for both the editor and exported games, and the recommended spec is a Linux distribution released after 2020.
+
+## Sources
+
+- [Godot Docs: system requirements (stable)](https://docs.godotengine.org/en/stable/about/system_requirements.html)
+- [Godot Docs: system requirements for 4.7](https://docs.godotengine.org/en/4.7/about/system_requirements.html)
+- [Godot Docs: frequently asked questions, supported platforms](https://docs.godotengine.org/en/stable/about/faq.html)
+
+
+---
+
+# How to use Godot: from first project to exported game
+
+URL: https://godot-pc.github.io/getting-started.html
+Updated: 2026-12-02
+
+This guide shows how to use Godot step by step, as the official docs describe it: create a project in the Project Manager, build a scene from nodes, run it, and export a playable build.
+
+## Key facts
+
+- Steps: 7
+- Level: Beginner
+- First screen: Project Manager
+- Run shortcut: F5, or Cmd + B on macOS
+- Save shortcut: Ctrl + S, or Cmd + S
+- Export menu: Project > Export
+- Checked: 2026-12-02
+
+To use Godot, create a project in the Project Manager with Create & Edit, add a root node such as a Label through Other Node, save the scene with Ctrl + S, and press F5 to pick it as the main scene and run it. To share the result, install export templates from Editor > Manage Export Templates and export from Project > Export.
+
+## Before you start
+
+Learning how to use Godot starts with two things: the editor from the [download page](download.html) and a machine that meets the [system requirements](system-requirements.html). Use the standard build unless you plan to write C#. Menu names below follow the current 4.x documentation; earlier 4.x releases used slightly different labels, such as Create instead of Create & Edit.
+
+## Seven steps to a running game
+
+1. Create a project: Start the editor and the Project Manager opens. Click Create, give the project a name and choose an empty folder, then click Create & Edit to make the folder and open it in the editor.
+2. Choose a renderer: In the same dialog pick Forward+, Mobile or Compatibility. Forward+ suits desktop 3D; Compatibility suits older hardware and the web. You can switch later.
+3. Turn on version control: Choose Git in the version control metadata option so the Project Manager writes .gitignore and .gitattributes files. For an existing project, the Project menu can generate the same files.
+4. Add a root node: In the Scene dock click Other Node, type Label to filter the list, select it and confirm. Set its Text property in the Inspector.
+5. Save the scene: Press Ctrl + S (Cmd + S on macOS) or use Scene > Save. Scenes are stored as .tscn files inside the project folder.
+6. Run the project: Press F5 (Cmd + B on macOS) or click Run Project. The first time, the editor asks you to pick a main scene; choose the one you saved. That is the scene players see first.
+7. Export a build: Open Editor > Manage Export Templates and install the templates for your version. Then open Project > Export, add a preset for your platform and click Export Project to write a playable build.
+
+## Three ideas that make the rest easier
+
+- Nodes are the building blocks: each does one job, such as drawing a sprite or playing a sound.
+- Scenes are saved trees of nodes, and any scene can be placed inside another as an instance.
+- Signals let one node tell others that something happened, such as a button press, without hard links between scripts.
+The docs follow these ideas with two complete tutorials, Your first 2D game and Your first 3D game, which are the natural next step after this page. Both use GDScript, so you also learn the language as you go.
+
+## Export details worth knowing
+
+Export templates are tied to the exact editor version, so after an update you install matching templates again. Presets are stored in export_presets.cfg, which is safe to commit to version control; signing secrets go in .godot/export_credentials.cfg, which you should keep out of the repository. Exports can also run from the command line with a preset name, which helps with automated builds.
+Mobile and Apple targets need extra tools. Android export uses OpenJDK 17 and the Android SDK, set up in the editor settings. For macOS, the docs explain how signing and notarization affect whether a Mac opens your app without warnings, with separate instructions for exporting from macOS, Windows or Linux.
+
+## If something goes wrong
+
+A slow first start with Forward+ or Mobile is normal while shaders compile. If a project crashes as it opens, start it in Recovery Mode from the Project Manager and disable the plugin or addon at fault. More fixes are on the [troubleshooting page](troubleshooting.html). Once a small project runs, the [review](review.html) helps you decide whether the engine fits a bigger one.
+
+
+## FAQ
+
+**What should I learn first in Godot?**
+
+Start with nodes and scenes, then GDScript and signals. The official step by step section covers these in order before the first 2D game tutorial.
+
+**Do I need to know programming to start?**
+
+It helps but is not required. The docs include a learning path for GDScript and link a browser app for practising it before you write game code.
+
+**Why does F5 ask me for a main scene?**
+
+The engine needs to know which scene to load first when the game starts. You pick it once and can change it later in Project Settings.
+
+**Why can't I export my game?**
+
+Export needs templates that match your exact editor version. Install them from Editor > Manage Export Templates, then add a preset in Project > Export and try again.
+
+**Should I use Git with my project?**
+
+Yes, the vendor recommends version control, especially before upgrading versions. Choose Git when creating the project so the right ignore files are written, and keep the .godot folder out of the repository.
+
+## Sources
+
+- [Godot Docs: using the Project Manager](https://docs.godotengine.org/en/latest/tutorials/editor/project_manager.html)
+- [Godot Docs: nodes and scenes, creating your first scene](https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html)
+- [Godot Docs: exporting projects and export templates](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html)
+- [Godot Docs: version control systems](https://docs.godotengine.org/en/stable/tutorials/best_practices/version_control_systems.html)
+
+
+---
+
+# Godot vs Unity: price, licence, languages and platforms compared
+
+URL: https://godot-pc.github.io/godot-vs-unity.html
+Updated: 2026-12-02
+
+Godot vs Unity comes down to four things for most teams: the licence, the price once revenue passes $200,000, the scripting languages and console access. Both make 2D and 3D games for desktop, mobile and the web.
+
+## Key facts
+
+- Godot price: Free, MIT licence
+- Unity Personal: Free under $200,000 revenue and funding
+- Unity Pro: $2,310 a year or $210 a month per seat
+- Unity Enterprise: Required above $25 million
+- Runtime fee: Cancelled by Unity
+- Godot consoles: Through third parties
+- Checked: 2026-12-02
+
+In Godot vs Unity, Godot is free under the MIT licence at any revenue, while Unity Personal is free only while revenue and funding over the last 12 months stay under $200,000; after that Unity Pro costs $2,310 a year per seat. Godot's docs say console releases need a third party, which is the main thing to check if consoles are in your plan.
+
+## The short answer
+
+For a solo developer or small team making 2D or modest 3D games for PC, mobile or the web, the free engine removes every licence question: no tiers, no seats, no revenue reporting. Unity costs nothing at first too, but its free plan ends at a revenue and funding limit, and its C# workflow is the only scripting option. The Godot vs Unity choice gets harder when consoles or C# on the web are required, because those are the free engine's two gaps.
+
+## Side by side
+
+|  | Godot 4.7.2 | Unity |
+|---|---|---|
+| Licence | MIT, open source | Proprietary |
+| Price for small teams | Free | Personal: free under $200,000 |
+| Paid tier | None | Pro: $2,310 a year or $210 a month per seat |
+| Above $25 million | Still free | Enterprise required |
+| Royalty or runtime fee | None | None, runtime fee cancelled |
+| Main language | GDScript, plus C# and C++ | C# |
+| C# export to the web | No in 4.x | Not covered here |
+| Console export | Third parties only, per its docs | Check Unity's platform pages |
+| Engine source | Open to everyone | Not open source |
+
+## Cost over time
+
+The licence is where the two differ most. Godot has no tiers: a game that earns nothing and a game that earns millions pay the same, which is nothing. Unity Personal is free for organisations whose revenue and funding over the last 12 months stay under $200,000. Above that line Unity Pro is required, listed at $2,310 a year per seat prepaid or $210 a month per seat, and above $25 million the Enterprise plan applies.
+Unity cancelled its planned runtime fee, so neither engine charges per install today. For a five person team past the Personal limit, Pro adds up to $11,550 a year at the listed annual price, a cost with no equivalent on the open source side. The [licence and cost page](is-godot-free.html) covers what the MIT terms ask in return.
+
+## Languages and workflow
+
+Unity scripts in C#. Its open source rival offers C# too, in a separate .NET build, but its default is GDScript, a Python like language built into the editor. Teams moving from Unity can stay in C#, with one limit: in 4.x, C# projects cannot be exported to the web. C++ is available through GDExtension without rebuilding the engine.
+Both editors attach behaviour to objects in a scene. The free engine's version is nodes and scenes, where any scene can be placed inside another, so prefabs, levels and UI screens all use one system.
+
+## Platforms and consoles
+
+The MIT engine exports to Windows, macOS, Linux, Android, iOS and the web, and 4.8 adds Apple Vision Pro. Console builds are not part of it: its docs explain that porting companies or middleware vendors such as W4 Games handle Switch, Xbox and PlayStation. If a console launch is in your plan, price that partner into the budget, or look at the other engines on the [alternatives page](alternatives.html).
+
+## Which one to pick
+
+- Pick Godot for 2D games, small teams, teaching and projects where you want no revenue limits or seat fees.
+- Pick Godot if you want to read or change the engine source.
+- Pick Unity if your team already ships C# games to the browser.
+- Pick Unity if you need a console release without hiring a porting partner, after checking its platform terms.
+For a cheaper paid option aimed at 2D, see [Godot vs GameMaker](godot-vs-gamemaker.html). To try the free engine on your own project, use the [download page](download.html).
+
+
+## FAQ
+
+**Is Godot better than Unity?**
+
+Neither is better for every project. The open source engine wins on cost, licence and access to its code; it lacks built in console export and C# web export, so check those against your plans.
+
+**Is Unity still free?**
+
+Unity Personal is free while revenue and funding over the last 12 months stay below $200,000. Above that, Unity Pro is required at $2,310 a year per seat, according to Unity's pricing pages read on 2 December 2026.
+
+**Can I use C# in Godot like in Unity?**
+
+Yes, with the .NET build on desktop and mobile. C# projects cannot be exported to the web in 4.x, which is the main difference for Unity developers.
+
+**Does Unity still have a runtime fee?**
+
+No. Unity announced that it cancelled the runtime fee, so games pay no per install charge.
+
+**How hard is it to move a Unity project over?**
+
+Expect to rebuild scenes and adapt code by hand, because the two editors store projects differently. C# knowledge carries over to the .NET build, and the node and scene model is quick to learn.
+
+## Sources
+
+- [Unity Personal: eligibility and revenue limit](https://unity.com/products/unity-personal)
+- [Unity pricing changes: Pro and Enterprise](https://unity.com/products/pricing-updates)
+- [Unity blog: Unity is canceling the runtime fee](https://unity.com/blog/unity-is-canceling-the-runtime-fee)
+- [Godot features page: languages and platforms](https://godotengine.org/features/)
+- [Godot Docs: console support](https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html)
+
+
+---
+
+# Godot vs GameMaker: which suits your 2D game?
+
+URL: https://godot-pc.github.io/godot-vs-gamemaker.html
+Updated: 2026-12-02
+
+Godot vs GameMaker is a common question for 2D developers. GameMaker charges for commercial and console releases; Godot charges nothing but leaves consoles to third parties. Here is how they compare on price, languages, 3D and platforms.
+
+## Key facts
+
+- Godot: Free for any use
+- GameMaker Free: Non commercial use only
+- GameMaker Professional: $99.99 one time
+- GameMaker Enterprise: $79.99 a month or $799.99 a year
+- Consoles: Godot via third parties, GameMaker via Enterprise
+- Checked: 2026-12-02
+
+In Godot vs GameMaker, Godot is free for every use including commercial games, while GameMaker is free only for non commercial work and needs a $99.99 one time Professional licence to sell on PC, mobile and web. Console exports need GameMaker Enterprise at $79.99 a month, whereas Godot relies on third party porting.
+
+## The short answer
+
+Both engines are popular for 2D, and both let you start for free. The difference shows up when you sell. With GameMaker, a commercial release on desktop, mobile or web needs the Professional licence, and consoles need an Enterprise subscription. With Godot, nothing changes when you start selling, but a console release means hiring a porting company or using middleware. The Godot vs GameMaker decision is therefore mostly about money, consoles and whether you will ever need 3D.
+
+## Side by side
+
+|  | Godot 4.7.2 | GameMaker |
+|---|---|---|
+| Free use | Everything, including commercial | Non commercial only |
+| Commercial PC, mobile, web | Free | Professional, $99.99 one time |
+| Console export | Third party porting or middleware | Enterprise, $79.99 a month or $799.99 a year |
+| Languages | GDScript, C#, C++ | GameMaker Language and visual scripting |
+| 3D | Full 3D renderers and tools | Built around 2D |
+| Engine source | Open, MIT | Closed |
+
+## Price in practice
+
+GameMaker's free tier can be kept indefinitely and shared with as many people as you like, as long as it earns no money. The Professional licence, a one time purchase of $99.99 or the local equivalent, unlocks commercial release to GX Games, Windows, macOS, Ubuntu, HTML5, Android, iOS and tvOS. Xbox, PlayStation and Switch exports sit in the Enterprise subscription.
+The MIT engine has no such steps; the [licence and cost page](is-godot-free.html) explains why. Over the life of one 2D game the gap is small if you stay on PC and mobile, since $99.99 once is modest. It grows if you want consoles and compare an ongoing subscription with a one off porting deal.
+
+## Languages and 2D tools
+
+GameMaker is built for 2D and uses its own scripting language plus visual scripting. The open source engine also has a dedicated 2D pipeline that works in pixels, with a tile map editor, terrains for autotiling, 2D lights, particles and skeletal animation. Its GDScript reads like Python, and the .NET build adds C# for programmers who already know it.
+Beginners can learn either. The free engine's docs walk through a complete 2D game, and the steps to set up a first project are in the [getting started guide](getting-started.html).
+
+## 3D and XR
+
+This is the clearest technical difference. The MIT engine includes full 3D with Vulkan, Direct3D 12 and Metal renderers, global illumination options and direct Blender import, plus built in OpenXR and WebXR. If a later project might move into 3D or VR, staying in one editor saves relearning a tool.
+
+## Which one to pick
+
+- Pick Godot if you want to sell games with no licence fee at all.
+- Pick Godot if 3D or XR may matter later.
+- Pick GameMaker if a console release is certain and you prefer one vendor handling the export.
+- Pick GameMaker if you already know its language and only make 2D games.
+Weighing a larger commercial engine too? Read [Godot vs Unity](godot-vs-unity.html), or browse the [other engines](alternatives.html). To try the free option, go to the [download page](download.html).
+
+
+## FAQ
+
+**Is Godot or GameMaker better for 2D?**
+
+Both have strong 2D tools. Godot is free for commercial work and adds 3D; GameMaker needs a paid licence to sell but includes console exports in its Enterprise plan.
+
+**Is GameMaker free?**
+
+It is free for non commercial use. Selling a game on PC, mobile or web needs the $99.99 Professional licence, and consoles need Enterprise at $79.99 a month or $799.99 a year, per GameMaker's help pages.
+
+**Can GameMaker make 3D games?**
+
+GameMaker is built around 2D. For full 3D tools, renderers and XR, an engine with a 3D pipeline such as the free MIT one is the better fit.
+
+**Which is easier for beginners?**
+
+Both are beginner friendly. GDScript reads like Python and the docs include full 2D and 3D tutorials, while GameMaker offers visual scripting for people who do not want to write code yet.
+
+**Can I publish to Nintendo Switch with either?**
+
+GameMaker supports Switch export through its Enterprise subscription. The free engine relies on third party porting companies or middleware such as W4 Games for Switch.
+
+## Sources
+
+- [GameMaker help: how to upgrade your licence, plans and platforms](https://gamemaker.io/en/help/articles/how-to-upgrade-your-gamemaker-licence)
+- [GameMaker FAQ: free and commercial use](https://gamemaker.io/en/help/articles/gamemaker-faq)
+- [Godot features page: 2D, 3D and XR](https://godotengine.org/features/)
+- [Godot Docs: console support](https://docs.godotengine.org/en/4.5/tutorials/platform/consoles.html)
+
+
+---
+
+# Godot alternatives: six other engines and how they differ
+
+URL: https://godot-pc.github.io/alternatives.html
+Updated: 2026-12-02
+
+Looking for Godot alternatives? Here are six engines and frameworks, from big commercial tools to small open source ones, with the licence terms and prices their own sites publish.
+
+## Key facts
+
+- Compared: 6 engines and frameworks
+- Free and open: LÖVE (zlib), Bevy (MIT or Apache 2.0)
+- Free, source available: Defold
+- Royalty based: Unreal Engine, 5% above $1 million
+- Seat based: Unity Pro, $2,310 a year
+- One time: GameMaker Professional, $99.99
+- Checked: 2026-12-02
+
+The main Godot alternatives are Unity and Unreal Engine for large commercial projects, GameMaker for 2D with paid console support, Defold for small cross platform games in Lua, and the code first frameworks LÖVE and Bevy. Only LÖVE and Bevy match its fully open, fee free licence; the others add seats, royalties or a closed source code base.
+
+## At a glance
+
+Most people search for Godot alternatives for one of three reasons: they need console support from the engine vendor, they want a different language, or they want a lighter tool. The table sums up how the six options handle money and code.
+| Engine | Licence | Cost | Language |
+|---|---|---|---|
+| Unity | Proprietary | Free under $200,000, then Pro $2,310 a year per seat | C# |
+| Unreal Engine | Proprietary EULA | Free for games, 5% royalty above $1 million | C++ |
+| GameMaker | Proprietary | Free non commercial, $99.99 Professional | GameMaker Language |
+| Defold | Apache 2.0 derived, source available | Free | Lua |
+| LÖVE | zlib | Free | Lua |
+| Bevy | MIT or Apache 2.0 | Free | Rust |
+
+## Unity
+
+The most common alternative. Unity Personal is free while an organisation's revenue and funding over the last 12 months stay under $200,000; above that Unity Pro costs $2,310 a year or $210 a month per seat, and Enterprise applies above $25 million. Unity cancelled its runtime fee. The detailed [Godot vs Unity comparison](godot-vs-unity.html) covers languages and platforms.
+
+## Unreal Engine
+
+Free to use for games until a product's lifetime gross revenue passes $1 million; above that, Epic takes a 5% royalty on earnings beyond the first million. The rate falls to 3.5% if the game launches on the Epic Games Store first or at the same time, and quarters with under $10,000 in revenue for that product are excluded. Companies using it for non game work with over $1 million in yearly revenue need a seat licence at $1,850 per user per year.
+
+## GameMaker
+
+A 2D focused engine with a free non commercial tier, a $99.99 one time Professional licence for selling on PC, mobile and web, and an Enterprise subscription at $79.99 a month or $799.99 a year for Xbox, PlayStation and Switch. The [GameMaker comparison](godot-vs-gamemaker.html) goes into detail.
+
+## Defold
+
+A free engine overseen by a foundation, released under a licence derived from Apache 2.0. It is source available rather than open source in the strict sense, because the licence blocks selling the engine itself. Game logic is written in Lua, the editor runs on Windows, macOS and Linux, and games target desktop, mobile, web and consoles, with console code shared privately.
+
+## LÖVE and Bevy
+
+Both are code first: there is no scene editor like the one in the free MIT engine. LÖVE is a 2D framework for Lua under the zlib licence, which allows commercial use, and runs on Windows, macOS, Linux, Android and iOS. Bevy is a Rust engine dual licensed under MIT or Apache 2.0; its own readme warns of breaking API changes roughly every three months, so it suits programmers who are comfortable tracking a moving target.
+
+## When to stay with Godot
+
+If you want a full visual editor, 2D and 3D in one tool, and no fees at any revenue, none of the six covers all three. The trade offs are console export and C# on the web, both covered in the [review](review.html). To try it, use the [download page](download.html).
+
+## FAQ
+
+**What is the best free alternative to Godot?**
+
+It depends on the language you want. Defold is free with a visual editor and Lua scripting, LÖVE is a free Lua framework for 2D, and Bevy is a free Rust engine. Unity Personal and Unreal are free to start but have revenue based limits.
+
+**Is Unreal Engine free?**
+
+Free for games until a product earns $1 million in lifetime gross revenue. Above that, a 5% royalty applies to earnings beyond the first million, or 3.5% with a simultaneous Epic Games Store launch.
+
+**Which alternative supports consoles?**
+
+Unreal, Unity and GameMaker Enterprise offer console paths from the vendor, and Defold targets consoles with privately shared code. The free MIT engine relies on third party porting companies.
+
+**Is Defold open source?**
+
+Not strictly. Its licence is derived from Apache 2.0 but stops others from selling the engine itself, so it is free and source available rather than open source.
+
+**Are LÖVE and Bevy good for beginners?**
+
+They suit people who already like writing code, because neither has a full scene editor. Beginners who want a visual editor usually start with an engine that has one.
+
+## Sources
+
+- [Unreal Engine licensing options and royalties](https://www.unrealengine.com/license)
+- [Unity Personal: eligibility and revenue limit](https://unity.com/products/unity-personal)
+- [GameMaker help: plans and platforms](https://gamemaker.io/en/help/articles/how-to-upgrade-your-gamemaker-licence)
+- [Defold: always free and developer friendly licence](https://defold.com/open/)
+- [LÖVE wiki: licence](https://love2d.org/wiki/License)
+
+
+---
+
+# Godot editor slow or crashing? Fixes from the official docs
+
+URL: https://godot-pc.github.io/troubleshooting.html
+Updated: 2026-12-02
+
+A Godot editor that is slow, noisy or crashing usually has a known cause. These are the fixes the official troubleshooting page and docs give, from the Low Processor Mode setting to Recovery Mode.
+
+## Key facts
+
+- Slow editor: Low Processor Mode Sleep to 33000
+- Long first start: Shader cache being built
+- Crash on open: Use Recovery Mode
+- Debug port: Network > Debug > Remote Port
+- Freeze after suspend: Try the Compatibility renderer
+- Report bugs: GitHub issue tracker
+- Checked: 2026-12-02
+
+If the Godot editor is slow and uses all your CPU and GPU, raise Low Processor Mode Sleep in Editor Settings to 33000 microseconds. A long first start with Forward+ or Mobile is the shader cache being built, and a project that crashes on opening should be opened in Recovery Mode to find the faulty plugin or addon.
+
+## The editor is slow and makes the computer noisy
+
+When the Godot editor is slow or the fans spin up, the official fix is to raise Low Processor Mode Sleep in Editor Settings to 33000 microseconds, which caps the editor at about 30 frames per second. The editor feels a little less reactive, but CPU and GPU use drop sharply.
+Nodes that redraw all the time, such as particles, also keep the editor busy. The docs suggest hiding them in the editor and making them visible from a script in _ready(), so they still appear in the running game. On macOS, high resolution Retina displays are a common cause of heavy GPU load.
+
+## The editor or project takes a long time to start
+
+With the Forward+ or Mobile renderer, the first start is slow by design: shaders compile and are then cached. The cache is rebuilt after an engine update, a graphics driver update or a switch to another graphics card, so expect one slow start after each of those.
+If every start stays slow, the docs list three other causes:
+- A Windows bug with some USB peripherals; Corsair iCUE is named as an example.
+- Firewall software blocking the debug port; change it under Network > Debug > Remote Port in Editor Settings.
+- Windows Defender scanning the project folder; add an exclusion for it.
+
+## The project crashes when you open it
+
+A crash right after opening a project from the Project Manager can come from an editor plugin, a GDExtension addon or something else in the project. Open the project in Recovery Mode, which loads it without the parts most likely to crash, then disable or update the culprit. Keep the project in version control so you can roll back a bad change.
+
+## Freezes or glitches after the PC wakes from sleep
+
+This mostly affects Linux with the proprietary NVIDIA driver. The docs note that the Compatibility renderer is less prone to suspend problems than Forward+ and Mobile, so switching renderer is the practical workaround if you cannot avoid suspending the machine with the editor open. The [system requirements page](system-requirements.html) explains what each renderer needs.
+
+## Export and .NET problems
+
+If export fails or the button is unavailable, check that export templates are installed and match your exact editor version; after every update, install the new templates from Editor > Manage Export Templates. The [getting started guide](getting-started.html) shows the full export procedure.
+If the .NET build will not start or cannot build C# scripts, install the .NET SDK, and on Windows use the binary that matches your real processor architecture, since emulation is not supported. The 4.8 release candidate needs .NET 10 or newer. Store copies from Steam, itch.io or the Epic Games Store have no C# support at all.
+
+## Still stuck?
+
+Search the GitHub issue tracker before you report a bug, and say whether something that worked in an earlier version broke, since regressions get priority. Only the latest patch release of each branch is supported on the official community platforms, so update first. A clean copy from the [download page](download.html) rules out a damaged or repackaged build.
+
+## FAQ
+
+**Why is the Godot editor using so much CPU?**
+
+The editor redraws often by default and constantly animated nodes add to it. Raise Low Processor Mode Sleep to 33000 microseconds in Editor Settings and hide particles in the editor to cut usage.
+
+**Why is the first start so slow?**
+
+With Forward+ or Mobile the engine compiles shaders and caches them on first launch. It happens again after an engine update, a driver update or a GPU change.
+
+**What is Recovery Mode?**
+
+A way to open a project from the Project Manager without the parts that usually cause crashes, such as editor plugins and GDExtension addons. Use it to find and fix the problem, then reopen the project normally.
+
+**Why can't the .NET build run my C# code?**
+
+It needs the .NET SDK installed, and on Windows the binary must match your processor architecture. The 4.8 release candidate requires .NET 10 or newer.
+
+**Where do I report a bug?**
+
+On the GitHub issue tracker, after searching for an existing report. Regressions, things that worked in a previous release, are especially useful to report.
+
+## Sources
+
+- [Godot Docs: troubleshooting](https://docs.godotengine.org/en/stable/tutorials/troubleshooting.html)
+- [Godot Docs: exporting projects and export templates](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html)
+- [Godot blog: Release candidate Godot 4.8 RC 1, bug reports](https://godotengine.org/article/release-candidate-godot-4-8-rc-1/)

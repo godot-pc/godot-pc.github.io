@@ -1,0 +1,23 @@
+# Scene Tree Notes
+
+> An independent guide to Godot Engine 4.7: what the free editor does, what it needs to run, how it compares with Unity and GameMaker, and where to get the official build.
+
+Independent guides to Godot Engine by Scene Tree Notes. Facts come from the vendor's pages on the date shown on each page.
+
+## Do it
+- [Download Godot Engine 4.7.2: which build to pick and how to run it](https://godot-pc.github.io/download.html): Godot Engine 4.7.2 download guide: standard vs .NET build, Windows, macOS and Linux files, export templates, MIT licence, extract and run steps.
+- [How to use Godot: from first project to exported game](https://godot-pc.github.io/getting-started.html): How to use Godot step by step: create a project, pick a renderer, add a node, save and run a scene with F5, install export templates and export your game.
+- [Godot editor slow or crashing? Fixes from the official docs](https://godot-pc.github.io/troubleshooting.html): Fix a slow Godot editor, long first startup, crashes when opening a project, freezes after suspend, missing export templates and .NET build problems.
+
+## Decide
+- [Godot Engine review: a free editor for 2D, 3D and XR, with clear limits](https://godot-pc.github.io/review.html): Godot Engine 4.7.2 review: nodes and scenes, GDScript and C#, 2D and 3D tools, XR, export targets, MIT licence, limits and a score of 8.5 out of 10.
+- [Is Godot free? Price, MIT licence and what you owe](https://godot-pc.github.io/is-godot-free.html): Godot is free under the MIT licence: no price, no seats, no royalties. What you must credit, what still costs money, and how Unity and GameMaker compare.
+- [Godot system requirements: what the editor needs to run](https://godot-pc.github.io/system-requirements.html): Godot 4.7 system requirements: 4 GB RAM minimum, Vulkan or OpenGL 3.3 GPU, 200 MB storage, plus recommended specs and which renderer to choose.
+
+## Compare
+- [Godot vs Unity: price, licence, languages and platforms compared](https://godot-pc.github.io/godot-vs-unity.html): Godot vs Unity: free MIT engine vs Unity Personal and Pro at $2,310 a year. Revenue limits, GDScript and C#, console exports and source access compared.
+- [Godot vs GameMaker: which suits your 2D game?](https://godot-pc.github.io/godot-vs-gamemaker.html): Godot vs GameMaker: free MIT engine vs GameMaker Free, Professional at $99.99 once and Enterprise for consoles. Languages, 3D support, platforms and limits.
+- [Godot alternatives: six other engines and how they differ](https://godot-pc.github.io/alternatives.html): Godot alternatives compared: Unity, Unreal Engine, GameMaker, Defold, LÖVE and Bevy. Prices, royalties, licences, languages and who each one suits.
+
+## Full text
+- [llms-full.txt](https://godot-pc.github.io/llms-full.txt): every guide on this site in plain markdown
